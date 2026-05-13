@@ -1,0 +1,92 @@
+/*
+  Project: Eco-Balade
+  Author: Alex Juré
+  Date: 2026-05-07
+  Description: style for locating gold waste
+  W3C Validator: OK
+*/
+
+body {
+    background-color: #d8e9d2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Cabin Sketch", "JetBrains Mono", Arial, Helvetica, sans-serif;
+}
+
+/*Partie titre*/
+
+.title {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+}
+
+h1,
+h2 {
+    color: #000000;
+    text-align: center;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+p{
+    font-size: 40px;
+    text-align: center;
+}
+
+span{
+    font-weight: bold;
+}
+
+i{
+    color: rgb(3, 136, 50);
+}
+
+.fa-location-dot{
+    color: rgb(218, 2, 2);
+}
+
+/*Version tablette*/
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+
+    /*Partie titre*/
+    .title {
+        width: 80%;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+}
+
+/*Version mobile*/
+
+@media screen and (max-width:767px) {
+
+    .title {
+        width: 95%;
+    }
+
+    h1 {
+        font-size: 50px;
+    }
+    
+    i{
+        font-size: 40px;
+    }
+    h2 {
+        font-size: 30px;
+    }
+
+}
