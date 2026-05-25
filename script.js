@@ -20,10 +20,12 @@ function handleSubmit(e) {
     const errorBox = document.querySelector(".errorMessage");
     let results = [];
 
+    const removeAccents = (str) => str.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
     inputs.forEach((input, index) => {
         // Nettoyage de la réponse : minuscule, pas d'espaces, pas d'apostrophes
-        const userAnswer = input.value.trim().toLowerCase().replace(/\s+/g, "").replace(/'/g, "");
-        const correctAnswer = solution[index].toLowerCase().replace(/'/g, "");
+        const userAnswer = removeAccents(input.value.trim().toLowerCase()).replace(/\s+/g, "").replace(/'/g, "");
+        const correctAnswer = removeAccents(solution[index].toLowerCase()).replace(/\s+/g, "").replace(/'/g, "");
 
         if (userAnswer !== "") {
             hasAnswer = true;
