@@ -6,7 +6,7 @@
 - Description: javaScript for "Eco-Balade" part 1 (index)
 */
 
-const solution = ["dechetd'or"];
+const solution = ["dechetdor"];
 
 const form = document.querySelector(".quizForm");
 
